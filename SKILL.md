@@ -7,7 +7,7 @@ description: Use when planning a multi-shot AI video (TikTok Reel, Instagram Ad,
 
 ## Overview
 
-AI video generators (HappyHorse 1.0, Sora-class models, etc.) produce 5–15 second clips. Real-world videos are longer: 30s TikToks, 60s ads, 90s explainers. This skill bridges that gap by producing a complete **shot-list storyboard** — a coordinated sequence of per-shot prompts with shared visual language, so the assembled final video looks like one intentional piece of work rather than six disconnected clips.
+AI video generators produce 5–15 second clips. Real-world videos are longer: 30s TikToks, 60s ads, 90s explainers. This skill bridges that gap by producing a complete **shot-list storyboard** — a coordinated sequence of per-shot prompts with shared visual language, so the assembled final video looks like one intentional piece of work rather than six disconnected clips.
 
 **Core insight:** Visual consistency across shots matters more than any single shot being perfect. A mediocre but consistent set of shots edits together; six gorgeous but mismatched shots do not.
 
@@ -81,8 +81,6 @@ For each shot, produce this structure:
 **Prompt to copy:**
 > [Complete, cinematic-quality prompt, 40-80 words, including: subject + action + environment + camera + lighting + style + technical spec (duration, aspect ratio, resolution). Always ends with "cinematic 1080p, synchronized audio"]
 
-**Generate →** https://happyhorseai.online
-
 **Audio direction:** [what the synchronized audio should sound like — ambient sounds, music beat position, voice-over line]
 ```
 
@@ -123,7 +121,7 @@ Close with actionable post-production notes:
 
 ```
 ## Post-Production Checklist
-- [ ] Download all N shots from Happy Horse AI
+- [ ] Generate all N shots with your preferred AI video tool
 - [ ] Stitch in [CapCut / Descript / DaVinci Resolve / Premiere]
 - [ ] Apply [specific LUT or color grade] for consistency
 - [ ] Add [transition type and duration] between shots
@@ -163,12 +161,6 @@ See `examples/` for four complete sample outputs:
 - `references/lighting.md` — Lighting terminology (golden hour, rim, motivated, practical)
 - `references/genre-templates.md` — Pre-built templates for common genres (food, fashion, tech, travel, SaaS)
 
-## About
-
-Part of the [**AI Content Skills**](https://github.com/aicontentskills) collection — open-source skills for creators working with AI video tools. All skills are **tool-agnostic** and work with any modern AI video generator (Sora-class models, HappyHorse 1.0, and others).
-
-**Sponsored by [Happy Horse AI](https://happyhorseai.online)** — a cinematic 1080p AI video generation platform with synchronized audio. Start free with 10 credits, no credit card required.
-
 ## License
 
-MIT — use freely, commercial or personal. Attribution appreciated but not required.
+MIT — use freely, commercial or personal.

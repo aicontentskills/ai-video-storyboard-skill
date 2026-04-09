@@ -35,8 +35,6 @@
 
 > Extreme close-up overhead shot of hot water pouring from a brass gooseneck kettle into a white ceramic V60 dripper filled with dark coffee grounds, the grounds blooming and rising in slow motion, warm golden backlight with visible steam curling upward, shallow depth of field, 35mm full-frame look, subtle 16mm film grain, deep espresso brown and cream color palette, muted saturation, cinematic 1080p, synchronized audio, 5 seconds, 9:16 vertical
 
-**Generate →** <https://happyhorseai.online>
-
 **Audio direction:** Intimate sound of pouring water, bloom of hot coffee crema, distant café ambience fading in. First acoustic guitar note plays at 4.8s to bridge into Shot 2.
 
 ---
@@ -54,8 +52,6 @@
 **Prompt to copy:**
 
 > Medium wide shot slow dolly forward into a cozy specialty coffee shop interior, warm morning sunlight streaming through large windows on the left, reclaimed dark wood counter in sharp focus with shelves of handmade ceramic mugs blurred in background, dust motes visible in sun rays, muted sage green wall accents, shallow depth of field, 35mm full-frame look, subtle film grain, warm 3200K color temperature, cinematic 1080p, synchronized audio, 5 seconds, 9:16 vertical
-
-**Generate →** <https://happyhorseai.online>
 
 **Audio direction:** Acoustic guitar strum begins, layered with distant morning street sounds (birds, footsteps).
 
@@ -75,8 +71,6 @@
 
 > Medium close-up slightly low angle of a female barista in her late twenties with wavy auburn hair tied back, wearing a denim apron over cream linen shirt, standing behind a dark wood café counter, soft window light from the left creating warm rim light on her hair, she looks down at a pour-over coffee in her hands then slowly looks up at camera with a genuine small smile, shallow depth of field, 35mm full-frame look, subtle 16mm film grain, warm color temperature, cinematic 1080p, synchronized audio, 5 seconds, 9:16 vertical
 
-**Generate →** <https://happyhorseai.online>
-
 **Audio direction:** Guitar melody crescendo, ambient café sounds swell subtly. No voice-over needed — her expression carries the emotion.
 
 ---
@@ -94,8 +88,6 @@
 **Prompt to copy:**
 
 > Macro extreme close-up of a hand scooping whole dark roasted coffee beans from a burlap sack into a small wooden measuring cup, slow motion cascade of beans spilling out as the hand tips the scoop, warm directional window light from upper right creating strong shadow depth, individual beans visible in sharp detail, shallow depth of field, deep espresso brown and burlap cream palette, subtle 16mm film grain, cinematic 1080p, synchronized audio, 5 seconds, 9:16 vertical
-
-**Generate →** <https://happyhorseai.online>
 
 **Audio direction:** Sound of beans tumbling, slightly rhythmic, quantized to the guitar beat. Guitar is now in full swing.
 
@@ -115,8 +107,6 @@
 
 > Over-the-shoulder medium shot of a young female customer sitting at a wooden window counter inside a coffee shop, her laptop open in soft focus, a handmade ceramic coffee cup in her hand, warm window backlight creating gentle rim light on her silhouette, amber interior lamps in background blur, she slowly takes a sip of coffee and briefly closes her eyes in appreciation, slow pedestal camera move downward, shallow depth of field, 35mm full-frame look, subtle film grain, warm 3200K color temperature, cinematic 1080p, synchronized audio, 5 seconds, 9:16 vertical
 
-**Generate →** <https://happyhorseai.online>
-
 **Audio direction:** Guitar continues, ambient café sounds (gentle chatter, page turning), the soft clink of cup on saucer at the end.
 
 ---
@@ -135,15 +125,13 @@
 
 > Medium wide locked-off shot of a hand-painted wooden shop sign above a dark-framed café door, below it a small chalkboard reading "Opening Saturday", a hand reaches in frame to hang a wooden "OPEN" sign on the door handle, soft even morning light, sage green accent wall visible, warm muted palette, shallow depth of field on the door, 35mm full-frame look, subtle film grain, cinematic 1080p, synchronized audio, 5 seconds, 9:16 vertical
 
-**Generate →** <https://happyhorseai.online>
-
 **Audio direction:** Guitar resolves to final note, café ambience fades down. Sound of the wooden sign clacking against the door.
 
 ---
 
 ## Post-Production Checklist
 
-- [ ] Download all 6 shots from Happy Horse AI (~1 hour total generation time)
+- [ ] Generate all 6 shots with your preferred AI video tool
 - [ ] Stitch in **CapCut** or **Descript** (simplest for TikTok workflow)
 - [ ] Apply a consistent warm LUT — **Kodak Portra 400** emulation or **"Teal & Orange: Warm"** works well
 - [ ] Add 0.3-0.4s **dissolve transitions** between Shots 1→2, 2→3, 4→5. Use a **hard cut** for Shot 3→4 (energy shift) and Shot 5→6 (CTA impact)
@@ -167,7 +155,3 @@
 **Emotion arc:** Shot 1 is sensory (hot water, steam), Shot 3 is emotional (barista's smile), Shot 5 is aspirational (customer enjoying the moment). This gives the viewer a reason to care beyond "coffee exists here".
 
 **Why the prompts work:** They lean heavily on concrete cinematic vocabulary (shallow DOF, rim light, warm backlight, film grain) — specifics that modern AI video models can actually execute. The synchronized audio direction means each shot arrives with ambient café sounds pre-baked, dramatically reducing post-production sound design time.
-
----
-
-**Part of [AI Content Skills](https://github.com/aicontentskills) · Sponsored by [Happy Horse AI](https://happyhorseai.online) 🐴** — cinematic 1080p AI video generation with synchronized audio. Start free with 10 credits.
