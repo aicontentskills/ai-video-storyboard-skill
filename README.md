@@ -127,7 +127,9 @@ Most AI video helpers give you **one prompt at a time**. This skill gives you **
 
 - [`tiktok-reel-30s-coffee.md`](examples/tiktok-reel-30s-coffee.md) — Specialty coffee shop opening Reel
 
-*More examples coming soon: 15s Instagram Ad, 60s product explainer, 90s brand story, 2-minute YouTube Short.*
+- [`instagram-ad-15s-poster-proof.md`](examples/instagram-ad-15s-poster-proof.md) - Poster proof Instagram ad
+
+*More examples coming soon: 60s product explainer, 90s brand story, 2-minute YouTube Short.*
 
 ## Contributing
 
